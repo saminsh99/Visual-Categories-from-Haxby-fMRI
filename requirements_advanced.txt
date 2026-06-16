@@ -1,0 +1,7 @@
+nilearn
+nibabel
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
